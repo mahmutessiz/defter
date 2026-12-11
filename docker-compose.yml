@@ -2,8 +2,6 @@ services:
   defter:
     build: .
     restart: unless-stopped
-    ports:
-      - "5153:5153"
     environment:
       BETTER_AUTH_URL: ${BETTER_AUTH_URL:?BETTER_AUTH_URL gerekli}
       BETTER_AUTH_TRUSTED_PROXIES: ${BETTER_AUTH_TRUSTED_PROXIES:-}
